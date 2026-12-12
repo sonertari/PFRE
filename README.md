@@ -50,7 +50,7 @@ PFRE takes security seriously:
 - The number of nested anchors in inline rules is restricted to a configurable maximum.
 - JavaScript use is kept to a minimum.
 
-![PFRE](https://github.com/sonertari/PFRE/blob/master/screenshots/PFRE.png)
+![PFRE](screenshots/PFRE.png)
 
 You can find a couple of screenshots on the [wiki](https://github.com/sonertari/PFRE/wiki).
 
@@ -58,8 +58,8 @@ You can find a couple of screenshots on the [wiki](https://github.com/sonertari/
 
 Here are the basic steps to obtain a working PFRE installation:
 
-- Install OpenBSD 7.9, perhaps in a VM.
-- Install PHP 8.5.5, php-pcntl, and php-cgi.
+- Install OpenBSD 8.0, perhaps in a VM.
+- Install PHP 8.5, php-pcntl, and php-cgi.
 - Copy the files in PFRE src folder to /var/www/htdocs/pfre/.
 - Configure httpd.conf for PFRE.
 - Create the admin user and set its password.
@@ -74,7 +74,7 @@ The OpenBSD installation guide is at [faq4](http://www.openbsd.org/faq/faq4.html
 
 Here are a couple of guidelines:
 
-- You can download install79.iso available at OpenBSD mirrors.
+- You can download install80.iso available at OpenBSD mirrors.
 - It may be easier to install a PFRE test system on a VM of your choice, e.g. VMware or VirtualBox, rather than bare hardware.
 - 256MB RAM and 8GB HD should be enough.
 - If you want to obtain a packet filtering firewall, make sure the VM has at least 2 ethernet interfaces:
@@ -106,14 +106,14 @@ Download the required packages from an OpenBSD mirror and copy them to $PKG\_PAT
 	gettext-runtime-1.0.tgz
 	libiconv-1.19.tgz
 	libsodium-1.0.22.tgz
-	libxml-2.15.3.tgz
+	libxml-2.15.4.tgz
 	oniguruma-6.9.10.tgz
-	pcre2-10.44.tgz
-	php-8.5.5.tgz
-	php-cgi-8.5.5.tgz
-	php-pcntl-8.5.5.tgz
-	uriparser-1.0.0.tgz
-	xz-5.8.3.tgz
+	pcre2-10.48.tgz
+	php-8.5.12p0.tgz
+	php-cgi-8.5.12p0.tgz
+	php-pcntl-8.5.12p0.tgz
+	uriparser-1.0.2.tgz
+	xz-5.8.4.tgz
 
 Install PHP, php-pcntl, and php-cgi by running the following commands, which should install their dependencies as well:
 
@@ -135,14 +135,14 @@ Here is the expected output of that command:
 	gettext-runtime-1.0 GNU gettext runtime libraries and programs
 	libiconv-1.19       character set conversion library
 	libsodium-1.0.22    library for network communications and cryptography
-	libxml-2.15.3       XML parsing library
+	libxml-2.15.4       XML parsing library
 	oniguruma-6.9.10    regular expressions library
-	pcre2-10.44         perl-compatible regular expression library, version 2
-	php-8.5.5           server-side HTML-embedded scripting language
-	php-cgi-8.5.5       php CGI binary
-	php-pcntl-8.5.5     PCNTL extensions for php
-	uriparser-1.0.0     URI parsing library
-	xz-5.8.3            library and tools for XZ and LZMA compressed files
+	pcre2-10.48         perl-compatible regular expression library, version 2
+	php-8.5.12p0        server-side HTML-embedded scripting language
+	php-cgi-8.5.12p0    php CGI binary
+	php-pcntl-8.5.12p0  PCNTL extensions for php
+	uriparser-1.0.2     URI parsing library
+	xz-5.8.4            library and tools for XZ and LZMA compressed files
 
 ### Install PFRE
 

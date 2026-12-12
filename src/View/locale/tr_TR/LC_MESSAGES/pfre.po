@@ -4,7 +4,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: PFRE 7.9\n"
+"Project-Id-Version: PFRE 8.0\n"
 "POT-Creation-Date: \n"
 "PO-Revision-Date: 2026-08-27 15:11+0300\n"
 "Last-Translator: Soner Tari <sonertari@gmail.com>\n"
